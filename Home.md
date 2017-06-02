@@ -1,1 +1,1 @@
-Welcome to the jafixbot wiki!
+How the fuck does GitHub work
